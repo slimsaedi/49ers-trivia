@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Francisco 49ers Trivia Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏈 San Francisco 49ers Trivia</h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">Score:</span>
+                    <span id="score" class="value">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">Difficulty:</span>
+                    <span id="difficulty" class="value">Easy</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">Questions:</span>
+                    <span id="question-count" class="value">0</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div id="start-screen" class="screen active">
+                <div class="welcome-content">
+                    <h2>Welcome to 49ers Trivia!</h2>
+                    <p>Test your knowledge of the San Francisco 49ers!</p>
+                    <p class="instructions">
+                        • Answer questions correctly to earn points<br>
+                        • Questions get harder as your score increases<br>
+                        • Try to get the highest score possible!
+                    </p>
+                    <button id="start-btn" class="btn btn-primary">Start Game</button>
+                </div>
+            </div>
+
+            <div id="game-screen" class="screen">
+                <div class="question-container">
+                    <div class="question-header">
+                        <span id="question-number" class="question-number">Question 1</span>
+                        <span id="points-value" class="points-value">+10 points</span>
+                    </div>
+                    <h2 id="question-text" class="question-text"></h2>
+                </div>
+
+                <div id="options-container" class="options-container">
+                    <!-- Options will be dynamically generated -->
+                </div>
+
+                <div id="feedback" class="feedback"></div>
+            </div>
+
+            <div id="game-over-screen" class="screen">
+                <div class="game-over-content">
+                    <h2>Game Over!</h2>
+                    <div class="final-stats">
+                        <div class="stat">
+                            <span class="stat-label">Final Score:</span>
+                            <span id="final-score" class="stat-value">0</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Questions Answered:</span>
+                            <span id="final-questions" class="stat-value">0</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Highest Difficulty:</span>
+                            <span id="final-difficulty" class="stat-value">Easy</span>
+                        </div>
+                    </div>
+                    <button id="play-again-btn" class="btn btn-primary">Play Again</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
+

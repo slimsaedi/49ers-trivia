@@ -1,0 +1,5 @@
+Server running at http://localhost:8080/
+GET /
+GET /
+GET /styles.css
+GET /game.js
